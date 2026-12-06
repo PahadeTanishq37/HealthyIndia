@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="366" viewBox="0 0 450 366">
+<rect width="450" height="366" fill="#f8fafc"/>
+<text x="225" y="28" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold" fill="#0f172a">Classmates Sheet (3 Characters) (Offline Artwork Preview)</text>
+<rect x="4" y="44" width="142" height="152" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(15.0, 46)">
+  <defs>
+    <linearGradient id="cSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+  </defs>
+  <!-- Seated uniform torso & desk-ready lower silhouette -->
+  <path d="M 38 78 Q 60 72 82 78 L 84 114 L 36 114 Z" fill="#f8fafc" stroke="#2c1d18" stroke-width="2"/>
+  <polygon points="56,79 64,79 62,102 60,106 58,102" fill="#dc2626"/>
+  <rect x="36" y="112" width="48" height="20" rx="4" fill="#1d3557" stroke="#111827" stroke-width="1.8"/>
+  <path d="M 38 82 Q 32 100 36 112" fill="none" stroke="#e7a977" stroke-width="7.5" stroke-linecap="round"/><path d="M 82 82 Q 88 100 84 112" fill="none" stroke="#e7a977" stroke-width="7.5" stroke-linecap="round"/>
+  <rect x="54" y="68" width="12" height="10" rx="4" fill="#e7a977" stroke="#2c1d18" stroke-width="1.5"/>
+  <ellipse cx="60" cy="46" rx="23" ry="24" fill="url(#cSkin)" stroke="#2c1d18" stroke-width="2"/>
+  <ellipse cx="34" cy="58" rx="6" ry="18" fill="#1f1e24" stroke="#111115" stroke-width="1.6"/><ellipse cx="86" cy="58" rx="6" ry="18" fill="#1f1e24" stroke="#111115" stroke-width="1.6"/><path d="M 36 42 Q 36 18 60 17 Q 84 18 84 42 Q 74 30 60 32 Q 46 30 36 42 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+  <circle cx="50" cy="46" r="4.2" fill="#ffffff" stroke="#2c1d18" stroke-width="1.3"/><circle cx="50.5" cy="46.5" r="2.4" fill="#3b2316"/><circle cx="70" cy="46" r="4.2" fill="#ffffff" stroke="#2c1d18" stroke-width="1.3"/><circle cx="69.5" cy="46.5" r="2.4" fill="#3b2316"/>
+  
+  <path d="M 53 58 Q 60 63 67 58" fill="none" stroke="#2c1d18" stroke-width="2" stroke-linecap="round"/>
+</g>
+<text x="75" y="190" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">classmate1_idle</text>
+<rect x="154" y="44" width="142" height="152" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(165.0, 46)">
+  <defs>
+    <linearGradient id="cSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3ba92"/>
+      <stop offset="100%" stop-color="#df9d6c"/>
+    </linearGradient>
+  </defs>
+  <!-- Seated uniform torso & desk-ready lower silhouette -->
+  <path d="M 38 78 Q 60 72 82 78 L 84 114 L 36 114 Z" fill="#f8fafc" stroke="#2c1d18" stroke-width="2"/>
+  <polygon points="56,79 64,79 62,102 60,106 58,102" fill="#dc2626"/>
+  <rect x="36" y="112" width="48" height="20" rx="4" fill="#1d3557" stroke="#111827" stroke-width="1.8"/>
+  <path d="M 38 82 Q 32 100 36 112" fill="none" stroke="#e7a977" stroke-width="7.5" stroke-linecap="round"/><path d="M 82 82 Q 88 100 84 112" fill="none" stroke="#e7a977" stroke-width="7.5" stroke-linecap="round"/>
+  <rect x="54" y="68" width="12" height="10" rx="4" fill="#df9d6c" stroke="#2c1d18" stroke-width="1.5"/>
+  <ellipse cx="60" cy="46" rx="23" ry="24" fill="url(#cSkin)" stroke="#2c1d18" stroke-width="2"/>
+  <path d="M 36 42 Q 36 18 60 17 Q 84 18 84 42 Q 75 30 65 29 Q 55 26 36 42 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+  <circle cx="50" cy="46" r="4.2" fill="#ffffff" stroke="#2c1d18" stroke-width="1.3"/><circle cx="50.5" cy="46.5" r="2.4" fill="#3b2316"/><circle cx="70" cy="46" r="4.2" fill="#ffffff" stroke="#2c1d18" stroke-width="1.3"/><circle cx="69.5" cy="46.5" r="2.4" fill="#3b2316"/>
+  <circle cx="50" cy="46" r="6.5" fill="none" stroke="#334155" stroke-width="1.6"/><circle cx="70" cy="46" r="6.5" fill="none" stroke="#334155" stroke-width="1.6"/><line x1="56.5" y1="46" x2="63.5" y2="46" stroke="#334155" stroke-width="1.6"/>
+  <path d="M 53 58 Q 60 63 67 58" fill="none" stroke="#2c1d18" stroke-width="2" stroke-linecap="round"/>
+</g>
+<text x="225" y="190" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">classmate2_idle</text>
+<rect x="304" y="44" width="142" height="152" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(315.0, 46)">
+  <defs>
+    <linearGradient id="cSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9cfb0"/>
+      <stop offset="100%" stop-color="#ebaf82"/>
+    </linearGradient>
+  </defs>
+  <!-- Seated uniform torso & desk-ready lower silhouette -->
+  <path d="M 38 78 Q 60 72 82 78 L 84 114 L 36 114 Z" fill="#f8fafc" stroke="#2c1d18" stroke-width="2"/>
+  <polygon points="56,79 64,79 62,102 60,106 58,102" fill="#dc2626"/>
+  <rect x="36" y="112" width="48" height="20" rx="4" fill="#1d3557" stroke="#111827" stroke-width="1.8"/>
+  <path d="M 38 82 Q 32 100 36 112" fill="none" stroke="#e7a977" stroke-width="7.5" stroke-linecap="round"/><path d="M 82 82 Q 88 100 84 112" fill="none" stroke="#e7a977" stroke-width="7.5" stroke-linecap="round"/>
+  <rect x="54" y="68" width="12" height="10" rx="4" fill="#ebaf82" stroke="#2c1d18" stroke-width="1.5"/>
+  <ellipse cx="60" cy="46" rx="23" ry="24" fill="url(#cSkin)" stroke="#2c1d18" stroke-width="2"/>
+  <ellipse cx="88" cy="40" rx="8" ry="14" fill="#1f1e24" stroke="#111115" stroke-width="1.6"/><path d="M 36 42 Q 36 18 60 17 Q 84 18 84 42 Q 72 28 60 30 Q 48 28 36 42 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+  <circle cx="50" cy="46" r="4.2" fill="#ffffff" stroke="#2c1d18" stroke-width="1.3"/><circle cx="50.5" cy="46.5" r="2.4" fill="#3b2316"/><circle cx="70" cy="46" r="4.2" fill="#ffffff" stroke="#2c1d18" stroke-width="1.3"/><circle cx="69.5" cy="46.5" r="2.4" fill="#3b2316"/>
+  
+  <path d="M 53 58 Q 60 63 67 58" fill="none" stroke="#2c1d18" stroke-width="2" stroke-linecap="round"/>
+</g>
+<text x="375" y="190" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">classmate3_idle</text>
+<rect x="4" y="204" width="142" height="152" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(15.0, 206)">
+  <defs>
+    <linearGradient id="cSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+  </defs>
+  <!-- Seated uniform torso & desk-ready lower silhouette -->
+  <path d="M 38 78 Q 60 72 82 78 L 84 114 L 36 114 Z" fill="#f8fafc" stroke="#2c1d18" stroke-width="2"/>
+  <polygon points="56,79 64,79 62,102 60,106 58,102" fill="#dc2626"/>
+  <rect x="36" y="112" width="48" height="20" rx="4" fill="#1d3557" stroke="#111827" stroke-width="1.8"/>
+  <path d="M 38 82 Q 48 92 56 84" fill="none" stroke="#e7a977" stroke-width="7.5" stroke-linecap="round"/><path d="M 82 82 Q 72 92 64 84" fill="none" stroke="#e7a977" stroke-width="7.5" stroke-linecap="round"/><circle cx="57" cy="84" r="4.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.4"/><circle cx="63" cy="84" r="4.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.4"/>
+  <rect x="54" y="68" width="12" height="10" rx="4" fill="#e7a977" stroke="#2c1d18" stroke-width="1.5"/>
+  <ellipse cx="60" cy="46" rx="23" ry="24" fill="url(#cSkin)" stroke="#2c1d18" stroke-width="2"/>
+  <ellipse cx="34" cy="58" rx="6" ry="18" fill="#1f1e24" stroke="#111115" stroke-width="1.6"/><ellipse cx="86" cy="58" rx="6" ry="18" fill="#1f1e24" stroke="#111115" stroke-width="1.6"/><path d="M 36 42 Q 36 18 60 17 Q 84 18 84 42 Q 74 30 60 32 Q 46 30 36 42 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+  <path d="M 45 47 Q 50 42 55 47" fill="none" stroke="#2c1d18" stroke-width="2.3" stroke-linecap="round"/><path d="M 65 47 Q 70 42 75 47" fill="none" stroke="#2c1d18" stroke-width="2.3" stroke-linecap="round"/>
+  
+  <path d="M 52 57 Q 60 66 68 57 Z" fill="#9b2226" stroke="#2c1d18" stroke-width="1.4"/>
+</g>
+<text x="75" y="350" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">classmate1_clap_1</text>
+<rect x="154" y="204" width="142" height="152" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(165.0, 206)">
+  <defs>
+    <linearGradient id="cSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3ba92"/>
+      <stop offset="100%" stop-color="#df9d6c"/>
+    </linearGradient>
+  </defs>
+  <!-- Seated uniform torso & desk-ready lower silhouette -->
+  <path d="M 38 78 Q 60 72 82 78 L 84 114 L 36 114 Z" fill="#f8fafc" stroke="#2c1d18" stroke-width="2"/>
+  <polygon points="56,79 64,79 62,102 60,106 58,102" fill="#dc2626"/>
+  <rect x="36" y="112" width="48" height="20" rx="4" fill="#1d3557" stroke="#111827" stroke-width="1.8"/>
+  <path d="M 38 82 Q 48 92 56 84" fill="none" stroke="#e7a977" stroke-width="7.5" stroke-linecap="round"/><path d="M 82 82 Q 72 92 64 84" fill="none" stroke="#e7a977" stroke-width="7.5" stroke-linecap="round"/><circle cx="57" cy="84" r="4.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.4"/><circle cx="63" cy="84" r="4.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.4"/>
+  <rect x="54" y="68" width="12" height="10" rx="4" fill="#df9d6c" stroke="#2c1d18" stroke-width="1.5"/>
+  <ellipse cx="60" cy="46" rx="23" ry="24" fill="url(#cSkin)" stroke="#2c1d18" stroke-width="2"/>
+  <path d="M 36 42 Q 36 18 60 17 Q 84 18 84 42 Q 75 30 65 29 Q 55 26 36 42 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+  <path d="M 45 47 Q 50 42 55 47" fill="none" stroke="#2c1d18" stroke-width="2.3" stroke-linecap="round"/><path d="M 65 47 Q 70 42 75 47" fill="none" stroke="#2c1d18" stroke-width="2.3" stroke-linecap="round"/>
+  <circle cx="50" cy="46" r="6.5" fill="none" stroke="#334155" stroke-width="1.6"/><circle cx="70" cy="46" r="6.5" fill="none" stroke="#334155" stroke-width="1.6"/><line x1="56.5" y1="46" x2="63.5" y2="46" stroke="#334155" stroke-width="1.6"/>
+  <path d="M 52 57 Q 60 66 68 57 Z" fill="#9b2226" stroke="#2c1d18" stroke-width="1.4"/>
+</g>
+<text x="225" y="350" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">classmate2_clap_1</text>
+<rect x="304" y="204" width="142" height="152" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(315.0, 206)">
+  <defs>
+    <linearGradient id="cSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9cfb0"/>
+      <stop offset="100%" stop-color="#ebaf82"/>
+    </linearGradient>
+  </defs>
+  <!-- Seated uniform torso & desk-ready lower silhouette -->
+  <path d="M 38 78 Q 60 72 82 78 L 84 114 L 36 114 Z" fill="#f8fafc" stroke="#2c1d18" stroke-width="2"/>
+  <polygon points="56,79 64,79 62,102 60,106 58,102" fill="#dc2626"/>
+  <rect x="36" y="112" width="48" height="20" rx="4" fill="#1d3557" stroke="#111827" stroke-width="1.8"/>
+  <path d="M 38 82 Q 48 92 56 84" fill="none" stroke="#e7a977" stroke-width="7.5" stroke-linecap="round"/><path d="M 82 82 Q 72 92 64 84" fill="none" stroke="#e7a977" stroke-width="7.5" stroke-linecap="round"/><circle cx="57" cy="84" r="4.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.4"/><circle cx="63" cy="84" r="4.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.4"/>
+  <rect x="54" y="68" width="12" height="10" rx="4" fill="#ebaf82" stroke="#2c1d18" stroke-width="1.5"/>
+  <ellipse cx="60" cy="46" rx="23" ry="24" fill="url(#cSkin)" stroke="#2c1d18" stroke-width="2"/>
+  <ellipse cx="88" cy="40" rx="8" ry="14" fill="#1f1e24" stroke="#111115" stroke-width="1.6"/><path d="M 36 42 Q 36 18 60 17 Q 84 18 84 42 Q 72 28 60 30 Q 48 28 36 42 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+  <path d="M 45 47 Q 50 42 55 47" fill="none" stroke="#2c1d18" stroke-width="2.3" stroke-linecap="round"/><path d="M 65 47 Q 70 42 75 47" fill="none" stroke="#2c1d18" stroke-width="2.3" stroke-linecap="round"/>
+  
+  <path d="M 52 57 Q 60 66 68 57 Z" fill="#9b2226" stroke="#2c1d18" stroke-width="1.4"/>
+</g>
+<text x="375" y="350" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">classmate3_clap_1</text>
+</svg>

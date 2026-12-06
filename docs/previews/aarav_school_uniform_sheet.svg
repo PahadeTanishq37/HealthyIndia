@@ -1,0 +1,427 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="291" viewBox="0 0 1050 291">
+<rect width="1050" height="291" fill="#f8fafc"/>
+<text x="525" y="28" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold" fill="#0f172a">Aarav School Uniform Sheet (6 Frames) (Offline Artwork Preview)</text>
+<rect x="4" y="44" width="167" height="237" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(7.5, 46)">
+  <defs>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38b2ac"/>
+      <stop offset="100%" stop-color="#228b86"/>
+    </linearGradient>
+    <linearGradient id="shortsGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b4c7e"/>
+      <stop offset="100%" stop-color="#1d3557"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="206" rx="34" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, 0.0)">
+    <!-- Legs -->
+    <path d="M 66 146 L 63 186 L 75 186 L 77 146 Z" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M 84 146 L 86 186 L 98 186 L 95 146 Z" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Shoes -->
+    <g transform="translate(59, 184) rotate(0)">
+      <rect x="0" y="0" width="22" height="11" rx="5.5" fill="#1f2937" stroke="#2c1d18" stroke-width="2"/>
+      <path d="M 2 9 L 20 9" stroke="#4b5563" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(85, 184) rotate(0)">
+      <rect x="0" y="0" width="22" height="11" rx="5.5" fill="#1f2937" stroke="#2c1d18" stroke-width="2"/>
+      <path d="M 2 9 L 20 9" stroke="#4b5563" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <!-- Shorts / Trousers -->
+    <path d="M 57 132 L 103 132 L 104 176 L 83 176 L 80 144 L 77 176 L 56 176 Z" fill="url(#shortsGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Backpack (behind shoulders when in school uniform) -->
+    <rect x="44" y="96" width="72" height="40" rx="12" fill="#f59e0b" stroke="#92400e" stroke-width="2"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 44 123 47 142" fill="none" stroke="#e7a977" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 54 102 Q 44 123 47 142" fill="none" stroke="#2c1d18" stroke-width="13" stroke-linecap="round" opacity="0.15"/>
+    <path d="M 54 102 Q 44 123 47 142" fill="none" stroke="#f0b688" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="47" cy="144" r="6.5" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.8"/>
+    <path d="M 106 102 Q 116 123 113 142" fill="none" stroke="#2c1d18" stroke-width="13" stroke-linecap="round" opacity="0.15"/>
+    <path d="M 106 102 Q 116 123 113 142" fill="none" stroke="#f0b688" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="113" cy="144" r="6.5" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.8"/>
+    <!-- Torso / Shirt -->
+    <path d="M 54 96 Q 80 90 106 96 L 104 136 L 56 136 Z" fill="#f8fafc" stroke="#2c1d18" stroke-width="2.2" stroke-linejoin="round"/><polygon points="75,98 85,98 83,128 80,132 77,128" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.2"/><path d="M 62 96 L 62 136 M 98 96 L 98 136" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+    <!-- Neck -->
+    <rect x="74" y="84" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+    <!-- Head -->
+    <g transform="rotate(0.0, 80, 64)">
+      <circle cx="52" cy="64" r="6" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+      <circle cx="108" cy="64" r="6" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+      <ellipse cx="80" cy="61" rx="28" ry="29" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2.2"/>
+      <ellipse cx="61" cy="70" rx="4.5" ry="2.6" fill="#f28482" fill-opacity="0.45"/>
+      <ellipse cx="99" cy="70" rx="4.5" ry="2.6" fill="#f28482" fill-opacity="0.45"/>
+      <!-- Hair -->
+      <path d="M 51 56 Q 50 25 80 24 Q 110 25 109 56 Q 103 41 90 40 Q 82 34 70 41 Q 58 41 51 56 Z" fill="#1f1e24" stroke="#111115" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M 65 32 Q 79 27 93 33" fill="none" stroke="#454352" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 60 53 Q 67 50 74 53" fill="none" stroke="#1e1b18" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M 86 53 Q 93 50 100 53" fill="none" stroke="#1e1b18" stroke-width="2.3" stroke-linecap="round"/>
+      <ellipse cx="67" cy="62" rx="5.5" ry="6.2" fill="#ffffff" stroke="#2c1d18" stroke-width="1.6"/>
+<circle cx="68" cy="62.5" r="3.5" fill="#3b2316"/>
+<circle cx="69.3" cy="60.6" r="1.3" fill="#ffffff"/>
+<ellipse cx="93" cy="62" rx="5.5" ry="6.2" fill="#ffffff" stroke="#2c1d18" stroke-width="1.6"/>
+<circle cx="92" cy="62.5" r="3.5" fill="#3b2316"/>
+<circle cx="93.3" cy="60.6" r="1.3" fill="#ffffff"/>
+      <path d="M 78 69 Q 80 72 82 69" fill="none" stroke="#c98656" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M 72 76 Q 80 83 88 76" fill="none" stroke="#2c1d18" stroke-width="2.4" stroke-linecap="round"/>
+      
+    </g>
+  </g>
+</g>
+<text x="87" y="275" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">aarav_school_uniform_idle</text>
+<rect x="179" y="44" width="167" height="237" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(182.5, 46)">
+  <defs>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38b2ac"/>
+      <stop offset="100%" stop-color="#228b86"/>
+    </linearGradient>
+    <linearGradient id="shortsGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b4c7e"/>
+      <stop offset="100%" stop-color="#1d3557"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="206" rx="34" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, -2)">
+    <!-- Legs -->
+    <path d="M 66 146 L 63 186 L 75 186 L 77 146 Z" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M 84 146 L 86 186 L 98 186 L 95 146 Z" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Shoes -->
+    <g transform="translate(59, 184) rotate(0)">
+      <rect x="0" y="0" width="22" height="11" rx="5.5" fill="#1f2937" stroke="#2c1d18" stroke-width="2"/>
+      <path d="M 2 9 L 20 9" stroke="#4b5563" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(85, 184) rotate(0)">
+      <rect x="0" y="0" width="22" height="11" rx="5.5" fill="#1f2937" stroke="#2c1d18" stroke-width="2"/>
+      <path d="M 2 9 L 20 9" stroke="#4b5563" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <!-- Shorts / Trousers -->
+    <path d="M 57 132 L 103 132 L 104 176 L 83 176 L 80 144 L 77 176 L 56 176 Z" fill="url(#shortsGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Backpack (behind shoulders when in school uniform) -->
+    <rect x="44" y="96" width="72" height="40" rx="12" fill="#f59e0b" stroke="#92400e" stroke-width="2"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 43 124 47 142" fill="none" stroke="#e7a977" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 54 102 Q 43 124 47 142" fill="none" stroke="#2c1d18" stroke-width="13" stroke-linecap="round" opacity="0.15"/>
+    <path d="M 54 102 Q 43 124 47 142" fill="none" stroke="#f0b688" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="47" cy="144" r="6.5" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.8"/>
+    <path d="M 106 102 Q 128 84 134 62" fill="none" stroke="#2c1d18" stroke-width="13" stroke-linecap="round" opacity="0.15"/>
+    <path d="M 106 102 Q 128 84 134 62" fill="none" stroke="#f0b688" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="134" cy="60" r="6.5" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.8"/>
+    <!-- Torso / Shirt -->
+    <path d="M 54 96 Q 80 90 106 96 L 104 136 L 56 136 Z" fill="#f8fafc" stroke="#2c1d18" stroke-width="2.2" stroke-linejoin="round"/><polygon points="75,98 85,98 83,128 80,132 77,128" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.2"/><path d="M 62 96 L 62 136 M 98 96 L 98 136" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+    <!-- Neck -->
+    <rect x="74" y="84" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+    <!-- Head -->
+    <g transform="rotate(0.0, 80, 64)">
+      <circle cx="52" cy="64" r="6" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+      <circle cx="108" cy="64" r="6" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+      <ellipse cx="80" cy="61" rx="28" ry="29" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2.2"/>
+      <ellipse cx="61" cy="70" rx="4.5" ry="2.6" fill="#f28482" fill-opacity="0.45"/>
+      <ellipse cx="99" cy="70" rx="4.5" ry="2.6" fill="#f28482" fill-opacity="0.45"/>
+      <!-- Hair -->
+      <path d="M 51 56 Q 50 25 80 24 Q 110 25 109 56 Q 103 41 90 40 Q 82 34 70 41 Q 58 41 51 56 Z" fill="#1f1e24" stroke="#111115" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M 65 32 Q 79 27 93 33" fill="none" stroke="#454352" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 60 53 Q 67 50 74 53" fill="none" stroke="#1e1b18" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M 86 53 Q 93 50 100 53" fill="none" stroke="#1e1b18" stroke-width="2.3" stroke-linecap="round"/>
+      <path d="M 61 63 Q 67 57 73 63" fill="none" stroke="#2c1d18" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M 87 63 Q 93 57 99 63" fill="none" stroke="#2c1d18" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M 78 69 Q 80 72 82 69" fill="none" stroke="#c98656" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M 70 75 Q 80 87 90 75 Z" fill="#8d2b2b" stroke="#2c1d18" stroke-width="1.8"/>
+<path d="M 73 76 L 87 76" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+      
+    </g>
+  </g>
+</g>
+<text x="262" y="275" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">aarav_school_uniform_happy</text>
+<rect x="354" y="44" width="167" height="237" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(357.5, 46)">
+  <defs>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38b2ac"/>
+      <stop offset="100%" stop-color="#228b86"/>
+    </linearGradient>
+    <linearGradient id="shortsGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b4c7e"/>
+      <stop offset="100%" stop-color="#1d3557"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="206" rx="34" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, -1.5)">
+    <!-- Legs -->
+    <path d="M 67 146 L 56 184 L 68 186 L 76 148 Z" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M 86 146 L 98 184 L 109 182 L 95 146 Z" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Shoes -->
+    <g transform="translate(52, 184) rotate(-8)">
+      <rect x="0" y="0" width="22" height="11" rx="5.5" fill="#1f2937" stroke="#2c1d18" stroke-width="2"/>
+      <path d="M 2 9 L 20 9" stroke="#4b5563" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(96, 181) rotate(8)">
+      <rect x="0" y="0" width="22" height="11" rx="5.5" fill="#1f2937" stroke="#2c1d18" stroke-width="2"/>
+      <path d="M 2 9 L 20 9" stroke="#4b5563" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <!-- Shorts / Trousers -->
+    <path d="M 57 132 L 103 132 L 104 176 L 83 176 L 80 144 L 77 176 L 56 176 Z" fill="url(#shortsGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Backpack (behind shoulders when in school uniform) -->
+    <rect x="44" y="96" width="72" height="40" rx="12" fill="#f59e0b" stroke="#92400e" stroke-width="2"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 40 120 38 138" fill="none" stroke="#e7a977" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 54 102 Q 40 120 38 138" fill="none" stroke="#2c1d18" stroke-width="13" stroke-linecap="round" opacity="0.15"/>
+    <path d="M 54 102 Q 40 120 38 138" fill="none" stroke="#f0b688" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="38" cy="140" r="6.5" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.8"/>
+    <path d="M 106 102 Q 122 118 126 134" fill="none" stroke="#2c1d18" stroke-width="13" stroke-linecap="round" opacity="0.15"/>
+    <path d="M 106 102 Q 122 118 126 134" fill="none" stroke="#f0b688" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="126" cy="136" r="6.5" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.8"/>
+    <!-- Torso / Shirt -->
+    <path d="M 54 96 Q 80 90 106 96 L 104 136 L 56 136 Z" fill="#f8fafc" stroke="#2c1d18" stroke-width="2.2" stroke-linejoin="round"/><polygon points="75,98 85,98 83,128 80,132 77,128" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.2"/><path d="M 62 96 L 62 136 M 98 96 L 98 136" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+    <!-- Neck -->
+    <rect x="74" y="84" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+    <!-- Head -->
+    <g transform="rotate(0.0, 80, 64)">
+      <circle cx="52" cy="64" r="6" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+      <circle cx="108" cy="64" r="6" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+      <ellipse cx="80" cy="61" rx="28" ry="29" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2.2"/>
+      <ellipse cx="61" cy="70" rx="4.5" ry="2.6" fill="#f28482" fill-opacity="0.45"/>
+      <ellipse cx="99" cy="70" rx="4.5" ry="2.6" fill="#f28482" fill-opacity="0.45"/>
+      <!-- Hair -->
+      <path d="M 51 56 Q 50 25 80 24 Q 110 25 109 56 Q 103 41 90 40 Q 82 34 70 41 Q 58 41 51 56 Z" fill="#1f1e24" stroke="#111115" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M 65 32 Q 79 27 93 33" fill="none" stroke="#454352" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 60 53 Q 67 50 74 53" fill="none" stroke="#1e1b18" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M 86 53 Q 93 50 100 53" fill="none" stroke="#1e1b18" stroke-width="2.3" stroke-linecap="round"/>
+      <ellipse cx="67" cy="62" rx="5.5" ry="6.2" fill="#ffffff" stroke="#2c1d18" stroke-width="1.6"/>
+<circle cx="68" cy="62.5" r="3.5" fill="#3b2316"/>
+<circle cx="69.3" cy="60.6" r="1.3" fill="#ffffff"/>
+<ellipse cx="93" cy="62" rx="5.5" ry="6.2" fill="#ffffff" stroke="#2c1d18" stroke-width="1.6"/>
+<circle cx="92" cy="62.5" r="3.5" fill="#3b2316"/>
+<circle cx="93.3" cy="60.6" r="1.3" fill="#ffffff"/>
+      <path d="M 78 69 Q 80 72 82 69" fill="none" stroke="#c98656" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M 72 76 Q 80 83 88 76" fill="none" stroke="#2c1d18" stroke-width="2.4" stroke-linecap="round"/>
+      
+    </g>
+  </g>
+</g>
+<text x="437" y="275" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">aarav_school_uniform_walk_1</text>
+<rect x="529" y="44" width="167" height="237" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(532.5, 46)">
+  <defs>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38b2ac"/>
+      <stop offset="100%" stop-color="#228b86"/>
+    </linearGradient>
+    <linearGradient id="shortsGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b4c7e"/>
+      <stop offset="100%" stop-color="#1d3557"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="206" rx="34" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, 0.0)">
+    <!-- Legs -->
+    <path d="M 67 146 L 63 184 L 74 185 L 77 148 Z" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M 86 146 L 90 183 L 101 182 L 95 146 Z" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Shoes -->
+    <g transform="translate(60, 183) rotate(0)">
+      <rect x="0" y="0" width="22" height="11" rx="5.5" fill="#1f2937" stroke="#2c1d18" stroke-width="2"/>
+      <path d="M 2 9 L 20 9" stroke="#4b5563" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(88, 181) rotate(0)">
+      <rect x="0" y="0" width="22" height="11" rx="5.5" fill="#1f2937" stroke="#2c1d18" stroke-width="2"/>
+      <path d="M 2 9 L 20 9" stroke="#4b5563" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <!-- Shorts / Trousers -->
+    <path d="M 57 132 L 103 132 L 104 176 L 83 176 L 80 144 L 77 176 L 56 176 Z" fill="url(#shortsGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Backpack (behind shoulders when in school uniform) -->
+    <rect x="44" y="96" width="72" height="40" rx="12" fill="#f59e0b" stroke="#92400e" stroke-width="2"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 44 123 47 142" fill="none" stroke="#e7a977" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 54 102 Q 44 123 47 142" fill="none" stroke="#2c1d18" stroke-width="13" stroke-linecap="round" opacity="0.15"/>
+    <path d="M 54 102 Q 44 123 47 142" fill="none" stroke="#f0b688" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="47" cy="144" r="6.5" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.8"/>
+    <path d="M 106 102 Q 116 123 113 142" fill="none" stroke="#2c1d18" stroke-width="13" stroke-linecap="round" opacity="0.15"/>
+    <path d="M 106 102 Q 116 123 113 142" fill="none" stroke="#f0b688" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="113" cy="144" r="6.5" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.8"/>
+    <!-- Torso / Shirt -->
+    <path d="M 54 96 Q 80 90 106 96 L 104 136 L 56 136 Z" fill="#f8fafc" stroke="#2c1d18" stroke-width="2.2" stroke-linejoin="round"/><polygon points="75,98 85,98 83,128 80,132 77,128" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.2"/><path d="M 62 96 L 62 136 M 98 96 L 98 136" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+    <!-- Neck -->
+    <rect x="74" y="84" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+    <!-- Head -->
+    <g transform="rotate(0.0, 80, 64)">
+      <circle cx="52" cy="64" r="6" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+      <circle cx="108" cy="64" r="6" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+      <ellipse cx="80" cy="61" rx="28" ry="29" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2.2"/>
+      <ellipse cx="61" cy="70" rx="4.5" ry="2.6" fill="#f28482" fill-opacity="0.45"/>
+      <ellipse cx="99" cy="70" rx="4.5" ry="2.6" fill="#f28482" fill-opacity="0.45"/>
+      <!-- Hair -->
+      <path d="M 51 56 Q 50 25 80 24 Q 110 25 109 56 Q 103 41 90 40 Q 82 34 70 41 Q 58 41 51 56 Z" fill="#1f1e24" stroke="#111115" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M 65 32 Q 79 27 93 33" fill="none" stroke="#454352" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 60 53 Q 67 50 74 53" fill="none" stroke="#1e1b18" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M 86 53 Q 93 50 100 53" fill="none" stroke="#1e1b18" stroke-width="2.3" stroke-linecap="round"/>
+      <ellipse cx="67" cy="62" rx="5.5" ry="6.2" fill="#ffffff" stroke="#2c1d18" stroke-width="1.6"/>
+<circle cx="68" cy="62.5" r="3.5" fill="#3b2316"/>
+<circle cx="69.3" cy="60.6" r="1.3" fill="#ffffff"/>
+<ellipse cx="93" cy="62" rx="5.5" ry="6.2" fill="#ffffff" stroke="#2c1d18" stroke-width="1.6"/>
+<circle cx="92" cy="62.5" r="3.5" fill="#3b2316"/>
+<circle cx="93.3" cy="60.6" r="1.3" fill="#ffffff"/>
+      <path d="M 78 69 Q 80 72 82 69" fill="none" stroke="#c98656" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M 72 76 Q 80 83 88 76" fill="none" stroke="#2c1d18" stroke-width="2.4" stroke-linecap="round"/>
+      
+    </g>
+  </g>
+</g>
+<text x="612" y="275" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">aarav_school_uniform_walk_2</text>
+<rect x="704" y="44" width="167" height="237" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(707.5, 46)">
+  <defs>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38b2ac"/>
+      <stop offset="100%" stop-color="#228b86"/>
+    </linearGradient>
+    <linearGradient id="shortsGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b4c7e"/>
+      <stop offset="100%" stop-color="#1d3557"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="206" rx="34" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, -1.5)">
+    <!-- Legs -->
+    <path d="M 67 146 L 96 184 L 107 181 L 78 146 Z" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M 86 146 L 57 183 L 68 186 L 95 146 Z" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Shoes -->
+    <g transform="translate(94, 181) rotate(8)">
+      <rect x="0" y="0" width="22" height="11" rx="5.5" fill="#1f2937" stroke="#2c1d18" stroke-width="2"/>
+      <path d="M 2 9 L 20 9" stroke="#4b5563" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(53, 183) rotate(-8)">
+      <rect x="0" y="0" width="22" height="11" rx="5.5" fill="#1f2937" stroke="#2c1d18" stroke-width="2"/>
+      <path d="M 2 9 L 20 9" stroke="#4b5563" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <!-- Shorts / Trousers -->
+    <path d="M 57 132 L 103 132 L 104 176 L 83 176 L 80 144 L 77 176 L 56 176 Z" fill="url(#shortsGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Backpack (behind shoulders when in school uniform) -->
+    <rect x="44" y="96" width="72" height="40" rx="12" fill="#f59e0b" stroke="#92400e" stroke-width="2"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 62 120 64 138" fill="none" stroke="#e7a977" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 54 102 Q 62 120 64 138" fill="none" stroke="#2c1d18" stroke-width="13" stroke-linecap="round" opacity="0.15"/>
+    <path d="M 54 102 Q 62 120 64 138" fill="none" stroke="#f0b688" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="64" cy="140" r="6.5" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.8"/>
+    <path d="M 106 102 Q 96 120 94 138" fill="none" stroke="#2c1d18" stroke-width="13" stroke-linecap="round" opacity="0.15"/>
+    <path d="M 106 102 Q 96 120 94 138" fill="none" stroke="#f0b688" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="94" cy="140" r="6.5" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.8"/>
+    <!-- Torso / Shirt -->
+    <path d="M 54 96 Q 80 90 106 96 L 104 136 L 56 136 Z" fill="#f8fafc" stroke="#2c1d18" stroke-width="2.2" stroke-linejoin="round"/><polygon points="75,98 85,98 83,128 80,132 77,128" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.2"/><path d="M 62 96 L 62 136 M 98 96 L 98 136" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+    <!-- Neck -->
+    <rect x="74" y="84" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+    <!-- Head -->
+    <g transform="rotate(0.0, 80, 64)">
+      <circle cx="52" cy="64" r="6" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+      <circle cx="108" cy="64" r="6" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+      <ellipse cx="80" cy="61" rx="28" ry="29" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2.2"/>
+      <ellipse cx="61" cy="70" rx="4.5" ry="2.6" fill="#f28482" fill-opacity="0.45"/>
+      <ellipse cx="99" cy="70" rx="4.5" ry="2.6" fill="#f28482" fill-opacity="0.45"/>
+      <!-- Hair -->
+      <path d="M 51 56 Q 50 25 80 24 Q 110 25 109 56 Q 103 41 90 40 Q 82 34 70 41 Q 58 41 51 56 Z" fill="#1f1e24" stroke="#111115" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M 65 32 Q 79 27 93 33" fill="none" stroke="#454352" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 60 53 Q 67 50 74 53" fill="none" stroke="#1e1b18" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M 86 53 Q 93 50 100 53" fill="none" stroke="#1e1b18" stroke-width="2.3" stroke-linecap="round"/>
+      <ellipse cx="67" cy="62" rx="5.5" ry="6.2" fill="#ffffff" stroke="#2c1d18" stroke-width="1.6"/>
+<circle cx="68" cy="62.5" r="3.5" fill="#3b2316"/>
+<circle cx="69.3" cy="60.6" r="1.3" fill="#ffffff"/>
+<ellipse cx="93" cy="62" rx="5.5" ry="6.2" fill="#ffffff" stroke="#2c1d18" stroke-width="1.6"/>
+<circle cx="92" cy="62.5" r="3.5" fill="#3b2316"/>
+<circle cx="93.3" cy="60.6" r="1.3" fill="#ffffff"/>
+      <path d="M 78 69 Q 80 72 82 69" fill="none" stroke="#c98656" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M 72 76 Q 80 83 88 76" fill="none" stroke="#2c1d18" stroke-width="2.4" stroke-linecap="round"/>
+      
+    </g>
+  </g>
+</g>
+<text x="787" y="275" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">aarav_school_uniform_walk_3</text>
+<rect x="879" y="44" width="167" height="237" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(882.5, 46)">
+  <defs>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38b2ac"/>
+      <stop offset="100%" stop-color="#228b86"/>
+    </linearGradient>
+    <linearGradient id="shortsGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b4c7e"/>
+      <stop offset="100%" stop-color="#1d3557"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="206" rx="34" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, 0.0)">
+    <!-- Legs -->
+    <path d="M 67 146 L 63 184 L 74 185 L 77 148 Z" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M 86 146 L 90 183 L 101 182 L 95 146 Z" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Shoes -->
+    <g transform="translate(60, 183) rotate(0)">
+      <rect x="0" y="0" width="22" height="11" rx="5.5" fill="#1f2937" stroke="#2c1d18" stroke-width="2"/>
+      <path d="M 2 9 L 20 9" stroke="#4b5563" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(88, 181) rotate(0)">
+      <rect x="0" y="0" width="22" height="11" rx="5.5" fill="#1f2937" stroke="#2c1d18" stroke-width="2"/>
+      <path d="M 2 9 L 20 9" stroke="#4b5563" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <!-- Shorts / Trousers -->
+    <path d="M 57 132 L 103 132 L 104 176 L 83 176 L 80 144 L 77 176 L 56 176 Z" fill="url(#shortsGrad)" stroke="#2c1d18" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Backpack (behind shoulders when in school uniform) -->
+    <rect x="44" y="96" width="72" height="40" rx="12" fill="#f59e0b" stroke="#92400e" stroke-width="2"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 42 124 46 144" fill="none" stroke="#e7a977" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 54 102 Q 42 124 46 144" fill="none" stroke="#2c1d18" stroke-width="13" stroke-linecap="round" opacity="0.15"/>
+    <path d="M 54 102 Q 42 124 46 144" fill="none" stroke="#f0b688" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="46" cy="146" r="6.5" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.8"/>
+    <path d="M 106 102 Q 118 124 114 144" fill="none" stroke="#2c1d18" stroke-width="13" stroke-linecap="round" opacity="0.15"/>
+    <path d="M 106 102 Q 118 124 114 144" fill="none" stroke="#f0b688" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="114" cy="146" r="6.5" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.8"/>
+    <!-- Torso / Shirt -->
+    <path d="M 54 96 Q 80 90 106 96 L 104 136 L 56 136 Z" fill="#f8fafc" stroke="#2c1d18" stroke-width="2.2" stroke-linejoin="round"/><polygon points="75,98 85,98 83,128 80,132 77,128" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.2"/><path d="M 62 96 L 62 136 M 98 96 L 98 136" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+    <!-- Neck -->
+    <rect x="74" y="84" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+    <!-- Head -->
+    <g transform="rotate(0.0, 80, 64)">
+      <circle cx="52" cy="64" r="6" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+      <circle cx="108" cy="64" r="6" fill="#e7a977" stroke="#2c1d18" stroke-width="1.8"/>
+      <ellipse cx="80" cy="61" rx="28" ry="29" fill="url(#skinGrad)" stroke="#2c1d18" stroke-width="2.2"/>
+      <ellipse cx="61" cy="70" rx="4.5" ry="2.6" fill="#f28482" fill-opacity="0.45"/>
+      <ellipse cx="99" cy="70" rx="4.5" ry="2.6" fill="#f28482" fill-opacity="0.45"/>
+      <!-- Hair -->
+      <path d="M 51 56 Q 50 25 80 24 Q 110 25 109 56 Q 103 41 90 40 Q 82 34 70 41 Q 58 41 51 56 Z" fill="#1f1e24" stroke="#111115" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M 65 32 Q 79 27 93 33" fill="none" stroke="#454352" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 60 53 Q 67 50 74 53" fill="none" stroke="#1e1b18" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M 86 53 Q 93 50 100 53" fill="none" stroke="#1e1b18" stroke-width="2.3" stroke-linecap="round"/>
+      <ellipse cx="67" cy="62" rx="5.5" ry="6.2" fill="#ffffff" stroke="#2c1d18" stroke-width="1.6"/>
+<circle cx="68" cy="62.5" r="3.5" fill="#3b2316"/>
+<circle cx="69.3" cy="60.6" r="1.3" fill="#ffffff"/>
+<ellipse cx="93" cy="62" rx="5.5" ry="6.2" fill="#ffffff" stroke="#2c1d18" stroke-width="1.6"/>
+<circle cx="92" cy="62.5" r="3.5" fill="#3b2316"/>
+<circle cx="93.3" cy="60.6" r="1.3" fill="#ffffff"/>
+      <path d="M 78 69 Q 80 72 82 69" fill="none" stroke="#c98656" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M 72 76 Q 80 83 88 76" fill="none" stroke="#2c1d18" stroke-width="2.4" stroke-linecap="round"/>
+      
+    </g>
+  </g>
+</g>
+<text x="962" y="275" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">aarav_school_uniform_walk_4</text>
+</svg>

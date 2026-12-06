@@ -1,0 +1,660 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="556" viewBox="0 0 1050 556">
+<rect width="1050" height="556" fill="#f8fafc"/>
+<text x="525" y="28" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold" fill="#0f172a">Teacher Costume Sheet (12 Frames) (Offline Artwork Preview)</text>
+<rect x="4" y="44" width="167" height="247" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(7.5, 46)">
+  <defs>
+    <linearGradient id="tSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="sariGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="221" rx="35" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, 0)">
+    <!-- Footwear -->
+    <rect x="60" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <rect x="84" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 44 124 48 146" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="48" cy="148" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    <path d="M 106 102 Q 116 124 112 146" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="112" cy="148" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    
+    <!-- Royal-blue & gold Sari -->
+    <path d="M 54 94 Q 80 88 106 94 L 114 206 L 46 206 Z" fill="url(#sariGrad)" stroke="#1e3a8a" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M 48 198 L 112 198" stroke="#fbbf24" stroke-width="4"/>
+    <path d="M 55 94 Q 76 126 108 148 L 104 160 Q 68 136 52 102 Z" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.6"/>
+    <path d="M 55 94 Q 76 126 108 148" fill="none" stroke="#fbbf24" stroke-width="2.6"/>
+    <!-- Neck -->
+    <rect x="74" y="80" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+    <!-- Head & Hair -->
+    <g transform="rotate(0.0, 80, 58)">
+      <ellipse cx="80" cy="34" rx="16" ry="13" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="54" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <circle cx="106" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <ellipse cx="80" cy="58" rx="25" ry="26" fill="url(#tSkin)" stroke="#2c1d18" stroke-width="2.1"/>
+      <path d="M 54 55 Q 55 27 80 27 Q 105 27 106 55 Q 98 39 80 39 Q 62 39 54 55 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="80" cy="49" r="2.2" fill="#1d4ed8"/>
+      <!-- Glasses -->
+      <rect x="61" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <rect x="85" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <line x1="75" y1="58" x2="85" y2="58" stroke="#334155" stroke-width="1.6"/>
+      <path d="M 61 50 Q 68 47 75 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+<path d="M 85 50 Q 92 47 99 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="68" cy="59" rx="5.2" ry="5.8" fill="#ffffff" stroke="#2c1d18" stroke-width="1.5"/>
+<circle cx="69" cy="59.5" r="3.2" fill="#3b2316"/>
+<circle cx="70.2" cy="57.8" r="1.2" fill="#ffffff"/>
+<ellipse cx="92" cy="59" rx="5.2" ry="5.8" fill="#ffffff" stroke="#2c1d18" stroke-width="1.5"/>
+<circle cx="91" cy="59.5" r="3.2" fill="#3b2316"/>
+<circle cx="92.2" cy="57.8" r="1.2" fill="#ffffff"/>
+      <path d="M 78.5 65 Q 80 68 81.5 65" fill="none" stroke="#c98656" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 72 72 Q 80 79 88 72" fill="none" stroke="#2c1d18" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  </g>
+</g>
+<text x="87" y="285" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">teacher_idle</text>
+<rect x="179" y="44" width="167" height="247" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(182.5, 46)">
+  <defs>
+    <linearGradient id="tSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="sariGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="221" rx="35" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, 0.0)">
+    <!-- Footwear -->
+    <rect x="60" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <rect x="84" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 44 124 48 146" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="48" cy="148" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    <path d="M 106 102 Q 116 124 112 146" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="112" cy="148" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    
+    <!-- Royal-blue & gold Sari -->
+    <path d="M 54 94 Q 80 88 106 94 L 114 206 L 46 206 Z" fill="url(#sariGrad)" stroke="#1e3a8a" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M 48 198 L 112 198" stroke="#fbbf24" stroke-width="4"/>
+    <path d="M 55 94 Q 76 126 108 148 L 104 160 Q 68 136 52 102 Z" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.6"/>
+    <path d="M 55 94 Q 76 126 108 148" fill="none" stroke="#fbbf24" stroke-width="2.6"/>
+    <!-- Neck -->
+    <rect x="74" y="80" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+    <!-- Head & Hair -->
+    <g transform="rotate(0.0, 80, 58)">
+      <ellipse cx="80" cy="34" rx="16" ry="13" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="54" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <circle cx="106" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <ellipse cx="80" cy="58" rx="25" ry="26" fill="url(#tSkin)" stroke="#2c1d18" stroke-width="2.1"/>
+      <path d="M 54 55 Q 55 27 80 27 Q 105 27 106 55 Q 98 39 80 39 Q 62 39 54 55 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="80" cy="49" r="2.2" fill="#1d4ed8"/>
+      <!-- Glasses -->
+      <rect x="61" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <rect x="85" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <line x1="75" y1="58" x2="85" y2="58" stroke="#334155" stroke-width="1.6"/>
+      <path d="M 61 50 Q 68 47 75 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+<path d="M 85 50 Q 92 47 99 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 63 59 Q 68 63 73 59" fill="none" stroke="#2c1d18" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 87 59 Q 92 63 97 59" fill="none" stroke="#2c1d18" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M 78.5 65 Q 80 68 81.5 65" fill="none" stroke="#c98656" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 72 72 Q 80 79 88 72" fill="none" stroke="#2c1d18" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  </g>
+</g>
+<text x="262" y="285" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">teacher_blink</text>
+<rect x="354" y="44" width="167" height="247" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(357.5, 46)">
+  <defs>
+    <linearGradient id="tSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="sariGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="221" rx="35" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, -1)">
+    <!-- Footwear -->
+    <rect x="60" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <rect x="84" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 44 124 48 146" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="48" cy="148" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    <path d="M 106 102 Q 116 124 112 146" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="112" cy="148" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    
+    <!-- Royal-blue & gold Sari -->
+    <path d="M 54 94 Q 80 88 106 94 L 114 206 L 46 206 Z" fill="url(#sariGrad)" stroke="#1e3a8a" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M 48 198 L 112 198" stroke="#fbbf24" stroke-width="4"/>
+    <path d="M 55 94 Q 76 126 108 148 L 104 160 Q 68 136 52 102 Z" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.6"/>
+    <path d="M 55 94 Q 76 126 108 148" fill="none" stroke="#fbbf24" stroke-width="2.6"/>
+    <!-- Neck -->
+    <rect x="74" y="80" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+    <!-- Head & Hair -->
+    <g transform="rotate(0.0, 80, 58)">
+      <ellipse cx="80" cy="34" rx="16" ry="13" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="54" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <circle cx="106" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <ellipse cx="80" cy="58" rx="25" ry="26" fill="url(#tSkin)" stroke="#2c1d18" stroke-width="2.1"/>
+      <path d="M 54 55 Q 55 27 80 27 Q 105 27 106 55 Q 98 39 80 39 Q 62 39 54 55 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="80" cy="49" r="2.2" fill="#1d4ed8"/>
+      <!-- Glasses -->
+      <rect x="61" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <rect x="85" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <line x1="75" y1="58" x2="85" y2="58" stroke="#334155" stroke-width="1.6"/>
+      <path d="M 61 50 Q 68 47 75 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+<path d="M 85 50 Q 92 47 99 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="68" cy="59" rx="5.2" ry="5.8" fill="#ffffff" stroke="#2c1d18" stroke-width="1.5"/>
+<circle cx="69" cy="59.5" r="3.2" fill="#3b2316"/>
+<circle cx="70.2" cy="57.8" r="1.2" fill="#ffffff"/>
+<ellipse cx="92" cy="59" rx="5.2" ry="5.8" fill="#ffffff" stroke="#2c1d18" stroke-width="1.5"/>
+<circle cx="91" cy="59.5" r="3.2" fill="#3b2316"/>
+<circle cx="92.2" cy="57.8" r="1.2" fill="#ffffff"/>
+      <path d="M 78.5 65 Q 80 68 81.5 65" fill="none" stroke="#c98656" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 71 72 Q 80 83 89 72 Z" fill="#9b2226" stroke="#2c1d18" stroke-width="1.6"/><path d="M 74 73 L 86 73" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+</g>
+<text x="437" y="285" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">teacher_smiling</text>
+<rect x="529" y="44" width="167" height="247" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(532.5, 46)">
+  <defs>
+    <linearGradient id="tSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="sariGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="221" rx="35" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, 0.0)">
+    <!-- Footwear -->
+    <rect x="60" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <rect x="84" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 43 124 48 144" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="48" cy="146" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    <path d="M 106 102 Q 122 116 126 104" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="127" cy="102" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    
+    <!-- Royal-blue & gold Sari -->
+    <path d="M 54 94 Q 80 88 106 94 L 114 206 L 46 206 Z" fill="url(#sariGrad)" stroke="#1e3a8a" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M 48 198 L 112 198" stroke="#fbbf24" stroke-width="4"/>
+    <path d="M 55 94 Q 76 126 108 148 L 104 160 Q 68 136 52 102 Z" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.6"/>
+    <path d="M 55 94 Q 76 126 108 148" fill="none" stroke="#fbbf24" stroke-width="2.6"/>
+    <!-- Neck -->
+    <rect x="74" y="80" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+    <!-- Head & Hair -->
+    <g transform="rotate(0.0, 80, 58)">
+      <ellipse cx="80" cy="34" rx="16" ry="13" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="54" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <circle cx="106" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <ellipse cx="80" cy="58" rx="25" ry="26" fill="url(#tSkin)" stroke="#2c1d18" stroke-width="2.1"/>
+      <path d="M 54 55 Q 55 27 80 27 Q 105 27 106 55 Q 98 39 80 39 Q 62 39 54 55 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="80" cy="49" r="2.2" fill="#1d4ed8"/>
+      <!-- Glasses -->
+      <rect x="61" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <rect x="85" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <line x1="75" y1="58" x2="85" y2="58" stroke="#334155" stroke-width="1.6"/>
+      <path d="M 61 50 Q 68 47 75 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+<path d="M 85 50 Q 92 47 99 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="68" cy="59" rx="5.2" ry="5.8" fill="#ffffff" stroke="#2c1d18" stroke-width="1.5"/>
+<circle cx="69" cy="59.5" r="3.2" fill="#3b2316"/>
+<circle cx="70.2" cy="57.8" r="1.2" fill="#ffffff"/>
+<ellipse cx="92" cy="59" rx="5.2" ry="5.8" fill="#ffffff" stroke="#2c1d18" stroke-width="1.5"/>
+<circle cx="91" cy="59.5" r="3.2" fill="#3b2316"/>
+<circle cx="92.2" cy="57.8" r="1.2" fill="#ffffff"/>
+      <path d="M 78.5 65 Q 80 68 81.5 65" fill="none" stroke="#c98656" stroke-width="1.6" stroke-linecap="round"/>
+      <ellipse cx="80" cy="75" rx="5" ry="3.5" fill="#9b2226" stroke="#2c1d18" stroke-width="1.5"/>
+    </g>
+  </g>
+</g>
+<text x="612" y="285" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">teacher_talking_1</text>
+<rect x="704" y="44" width="167" height="247" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(707.5, 46)">
+  <defs>
+    <linearGradient id="tSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="sariGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="221" rx="35" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, -1)">
+    <!-- Footwear -->
+    <rect x="60" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <rect x="84" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 43 124 48 144" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="48" cy="146" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    <path d="M 106 102 Q 122 116 126 104" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="127" cy="102" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    
+    <!-- Royal-blue & gold Sari -->
+    <path d="M 54 94 Q 80 88 106 94 L 114 206 L 46 206 Z" fill="url(#sariGrad)" stroke="#1e3a8a" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M 48 198 L 112 198" stroke="#fbbf24" stroke-width="4"/>
+    <path d="M 55 94 Q 76 126 108 148 L 104 160 Q 68 136 52 102 Z" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.6"/>
+    <path d="M 55 94 Q 76 126 108 148" fill="none" stroke="#fbbf24" stroke-width="2.6"/>
+    <!-- Neck -->
+    <rect x="74" y="80" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+    <!-- Head & Hair -->
+    <g transform="rotate(0.0, 80, 58)">
+      <ellipse cx="80" cy="34" rx="16" ry="13" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="54" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <circle cx="106" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <ellipse cx="80" cy="58" rx="25" ry="26" fill="url(#tSkin)" stroke="#2c1d18" stroke-width="2.1"/>
+      <path d="M 54 55 Q 55 27 80 27 Q 105 27 106 55 Q 98 39 80 39 Q 62 39 54 55 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="80" cy="49" r="2.2" fill="#1d4ed8"/>
+      <!-- Glasses -->
+      <rect x="61" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <rect x="85" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <line x1="75" y1="58" x2="85" y2="58" stroke="#334155" stroke-width="1.6"/>
+      <path d="M 61 50 Q 68 47 75 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+<path d="M 85 50 Q 92 47 99 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="68" cy="59" rx="5.2" ry="5.8" fill="#ffffff" stroke="#2c1d18" stroke-width="1.5"/>
+<circle cx="69" cy="59.5" r="3.2" fill="#3b2316"/>
+<circle cx="70.2" cy="57.8" r="1.2" fill="#ffffff"/>
+<ellipse cx="92" cy="59" rx="5.2" ry="5.8" fill="#ffffff" stroke="#2c1d18" stroke-width="1.5"/>
+<circle cx="91" cy="59.5" r="3.2" fill="#3b2316"/>
+<circle cx="92.2" cy="57.8" r="1.2" fill="#ffffff"/>
+      <path d="M 78.5 65 Q 80 68 81.5 65" fill="none" stroke="#c98656" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 73 72 Q 80 82 87 72 Z" fill="#9b2226" stroke="#2c1d18" stroke-width="1.5"/>
+    </g>
+  </g>
+</g>
+<text x="787" y="285" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">teacher_talking_2</text>
+<rect x="879" y="44" width="167" height="247" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(882.5, 46)">
+  <defs>
+    <linearGradient id="tSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="sariGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="221" rx="35" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, 0.0)">
+    <!-- Footwear -->
+    <rect x="60" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <rect x="84" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 44 124 48 146" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="48" cy="148" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    <path d="M 106 102 Q 116 124 112 146" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="112" cy="148" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    
+    <!-- Royal-blue & gold Sari -->
+    <path d="M 54 94 Q 80 88 106 94 L 114 206 L 46 206 Z" fill="url(#sariGrad)" stroke="#1e3a8a" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M 48 198 L 112 198" stroke="#fbbf24" stroke-width="4"/>
+    <path d="M 55 94 Q 76 126 108 148 L 104 160 Q 68 136 52 102 Z" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.6"/>
+    <path d="M 55 94 Q 76 126 108 148" fill="none" stroke="#fbbf24" stroke-width="2.6"/>
+    <!-- Neck -->
+    <rect x="74" y="80" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+    <!-- Head & Hair -->
+    <g transform="rotate(0.0, 80, 58)">
+      <ellipse cx="80" cy="34" rx="16" ry="13" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="54" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <circle cx="106" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <ellipse cx="80" cy="58" rx="25" ry="26" fill="url(#tSkin)" stroke="#2c1d18" stroke-width="2.1"/>
+      <path d="M 54 55 Q 55 27 80 27 Q 105 27 106 55 Q 98 39 80 39 Q 62 39 54 55 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="80" cy="49" r="2.2" fill="#1d4ed8"/>
+      <!-- Glasses -->
+      <rect x="61" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <rect x="85" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <line x1="75" y1="58" x2="85" y2="58" stroke="#334155" stroke-width="1.6"/>
+      <path d="M 61 50 Q 68 47 75 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+<path d="M 85 50 Q 92 47 99 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="68" cy="59" rx="5.2" ry="5.8" fill="#ffffff" stroke="#2c1d18" stroke-width="1.5"/>
+<circle cx="69" cy="59.5" r="3.2" fill="#3b2316"/>
+<circle cx="70.2" cy="57.8" r="1.2" fill="#ffffff"/>
+<ellipse cx="92" cy="59" rx="5.2" ry="5.8" fill="#ffffff" stroke="#2c1d18" stroke-width="1.5"/>
+<circle cx="91" cy="59.5" r="3.2" fill="#3b2316"/>
+<circle cx="92.2" cy="57.8" r="1.2" fill="#ffffff"/>
+      <path d="M 78.5 65 Q 80 68 81.5 65" fill="none" stroke="#c98656" stroke-width="1.6" stroke-linecap="round"/>
+      <ellipse cx="80" cy="75" rx="3.8" ry="5" fill="#9b2226" stroke="#2c1d18" stroke-width="1.5"/>
+    </g>
+  </g>
+</g>
+<text x="962" y="285" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">teacher_talking_3</text>
+<rect x="4" y="299" width="167" height="247" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(7.5, 301)">
+  <defs>
+    <linearGradient id="tSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="sariGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="221" rx="35" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, 0.0)">
+    <!-- Footwear -->
+    <rect x="60" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <rect x="84" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 42 124 47 146" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="47" cy="148" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    <path d="M 106 102 Q 128 84 134 58" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="134" cy="56" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    
+    <!-- Royal-blue & gold Sari -->
+    <path d="M 54 94 Q 80 88 106 94 L 114 206 L 46 206 Z" fill="url(#sariGrad)" stroke="#1e3a8a" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M 48 198 L 112 198" stroke="#fbbf24" stroke-width="4"/>
+    <path d="M 55 94 Q 76 126 108 148 L 104 160 Q 68 136 52 102 Z" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.6"/>
+    <path d="M 55 94 Q 76 126 108 148" fill="none" stroke="#fbbf24" stroke-width="2.6"/>
+    <!-- Neck -->
+    <rect x="74" y="80" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+    <!-- Head & Hair -->
+    <g transform="rotate(0.0, 80, 58)">
+      <ellipse cx="80" cy="34" rx="16" ry="13" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="54" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <circle cx="106" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <ellipse cx="80" cy="58" rx="25" ry="26" fill="url(#tSkin)" stroke="#2c1d18" stroke-width="2.1"/>
+      <path d="M 54 55 Q 55 27 80 27 Q 105 27 106 55 Q 98 39 80 39 Q 62 39 54 55 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="80" cy="49" r="2.2" fill="#1d4ed8"/>
+      <!-- Glasses -->
+      <rect x="61" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <rect x="85" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <line x1="75" y1="58" x2="85" y2="58" stroke="#334155" stroke-width="1.6"/>
+      <path d="M 61 50 Q 68 47 75 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+<path d="M 85 50 Q 92 47 99 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 62 60 Q 68 54 74 60" fill="none" stroke="#2c1d18" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 86 60 Q 92 54 98 60" fill="none" stroke="#2c1d18" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 78.5 65 Q 80 68 81.5 65" fill="none" stroke="#c98656" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 71 72 Q 80 83 89 72 Z" fill="#9b2226" stroke="#2c1d18" stroke-width="1.6"/><path d="M 74 73 L 86 73" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+</g>
+<text x="87" y="540" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">teacher_greeting</text>
+<rect x="179" y="299" width="167" height="247" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(182.5, 301)">
+  <defs>
+    <linearGradient id="tSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="sariGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="221" rx="35" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, 0.0)">
+    <!-- Footwear -->
+    <rect x="60" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <rect x="84" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 42 124 48 146" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="48" cy="148" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    <path d="M 106 102 Q 128 96 144 86" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="146" cy="86" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    <line x1="146" y1="86" x2="156" y2="62" stroke="#92400e" stroke-width="3" stroke-linecap="round"/>
+    <!-- Royal-blue & gold Sari -->
+    <path d="M 54 94 Q 80 88 106 94 L 114 206 L 46 206 Z" fill="url(#sariGrad)" stroke="#1e3a8a" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M 48 198 L 112 198" stroke="#fbbf24" stroke-width="4"/>
+    <path d="M 55 94 Q 76 126 108 148 L 104 160 Q 68 136 52 102 Z" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.6"/>
+    <path d="M 55 94 Q 76 126 108 148" fill="none" stroke="#fbbf24" stroke-width="2.6"/>
+    <!-- Neck -->
+    <rect x="74" y="80" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+    <!-- Head & Hair -->
+    <g transform="rotate(0.0, 80, 58)">
+      <ellipse cx="80" cy="34" rx="16" ry="13" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="54" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <circle cx="106" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <ellipse cx="80" cy="58" rx="25" ry="26" fill="url(#tSkin)" stroke="#2c1d18" stroke-width="2.1"/>
+      <path d="M 54 55 Q 55 27 80 27 Q 105 27 106 55 Q 98 39 80 39 Q 62 39 54 55 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="80" cy="49" r="2.2" fill="#1d4ed8"/>
+      <!-- Glasses -->
+      <rect x="61" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <rect x="85" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <line x1="75" y1="58" x2="85" y2="58" stroke="#334155" stroke-width="1.6"/>
+      <path d="M 61 50 Q 68 47 75 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+<path d="M 85 50 Q 92 47 99 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="68" cy="59" rx="5.2" ry="5.8" fill="#ffffff" stroke="#2c1d18" stroke-width="1.5"/>
+<circle cx="69" cy="59.5" r="3.2" fill="#3b2316"/>
+<circle cx="70.2" cy="57.8" r="1.2" fill="#ffffff"/>
+<ellipse cx="92" cy="59" rx="5.2" ry="5.8" fill="#ffffff" stroke="#2c1d18" stroke-width="1.5"/>
+<circle cx="91" cy="59.5" r="3.2" fill="#3b2316"/>
+<circle cx="92.2" cy="57.8" r="1.2" fill="#ffffff"/>
+      <path d="M 78.5 65 Q 80 68 81.5 65" fill="none" stroke="#c98656" stroke-width="1.6" stroke-linecap="round"/>
+      <ellipse cx="80" cy="75" rx="5" ry="3.5" fill="#9b2226" stroke="#2c1d18" stroke-width="1.5"/>
+    </g>
+  </g>
+</g>
+<text x="262" y="540" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">teacher_pointing</text>
+<rect x="354" y="299" width="167" height="247" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(357.5, 301)">
+  <defs>
+    <linearGradient id="tSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="sariGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="221" rx="35" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, 0.0)">
+    <!-- Footwear -->
+    <rect x="60" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <rect x="84" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 36 112 34 96" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="34" cy="94" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    <path d="M 106 102 Q 124 112 126 96" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="126" cy="94" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    
+    <!-- Royal-blue & gold Sari -->
+    <path d="M 54 94 Q 80 88 106 94 L 114 206 L 46 206 Z" fill="url(#sariGrad)" stroke="#1e3a8a" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M 48 198 L 112 198" stroke="#fbbf24" stroke-width="4"/>
+    <path d="M 55 94 Q 76 126 108 148 L 104 160 Q 68 136 52 102 Z" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.6"/>
+    <path d="M 55 94 Q 76 126 108 148" fill="none" stroke="#fbbf24" stroke-width="2.6"/>
+    <!-- Neck -->
+    <rect x="74" y="80" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+    <!-- Head & Hair -->
+    <g transform="rotate(0.0, 80, 58)">
+      <ellipse cx="80" cy="34" rx="16" ry="13" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="54" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <circle cx="106" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <ellipse cx="80" cy="58" rx="25" ry="26" fill="url(#tSkin)" stroke="#2c1d18" stroke-width="2.1"/>
+      <path d="M 54 55 Q 55 27 80 27 Q 105 27 106 55 Q 98 39 80 39 Q 62 39 54 55 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="80" cy="49" r="2.2" fill="#1d4ed8"/>
+      <!-- Glasses -->
+      <rect x="61" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <rect x="85" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <line x1="75" y1="58" x2="85" y2="58" stroke="#334155" stroke-width="1.6"/>
+      <path d="M 61 50 Q 68 47 75 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+<path d="M 85 50 Q 92 47 99 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="68" cy="59" rx="5.2" ry="5.8" fill="#ffffff" stroke="#2c1d18" stroke-width="1.5"/>
+<circle cx="69" cy="59.5" r="3.2" fill="#3b2316"/>
+<circle cx="70.2" cy="57.8" r="1.2" fill="#ffffff"/>
+<ellipse cx="92" cy="59" rx="5.2" ry="5.8" fill="#ffffff" stroke="#2c1d18" stroke-width="1.5"/>
+<circle cx="91" cy="59.5" r="3.2" fill="#3b2316"/>
+<circle cx="92.2" cy="57.8" r="1.2" fill="#ffffff"/>
+      <path d="M 78.5 65 Q 80 68 81.5 65" fill="none" stroke="#c98656" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 73 72 Q 80 82 87 72 Z" fill="#9b2226" stroke="#2c1d18" stroke-width="1.5"/>
+    </g>
+  </g>
+</g>
+<text x="437" y="540" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">teacher_explaining</text>
+<rect x="529" y="299" width="167" height="247" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(532.5, 301)">
+  <defs>
+    <linearGradient id="tSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="sariGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="221" rx="35" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, 0.0)">
+    <!-- Footwear -->
+    <rect x="60" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <rect x="84" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 44 124 48 144" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="48" cy="146" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    <path d="M 106 102 Q 122 114 116 98" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="116" cy="96" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    
+    <!-- Royal-blue & gold Sari -->
+    <path d="M 54 94 Q 80 88 106 94 L 114 206 L 46 206 Z" fill="url(#sariGrad)" stroke="#1e3a8a" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M 48 198 L 112 198" stroke="#fbbf24" stroke-width="4"/>
+    <path d="M 55 94 Q 76 126 108 148 L 104 160 Q 68 136 52 102 Z" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.6"/>
+    <path d="M 55 94 Q 76 126 108 148" fill="none" stroke="#fbbf24" stroke-width="2.6"/>
+    <!-- Neck -->
+    <rect x="74" y="80" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+    <!-- Head & Hair -->
+    <g transform="rotate(-3, 80, 58)">
+      <ellipse cx="80" cy="34" rx="16" ry="13" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="54" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <circle cx="106" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <ellipse cx="80" cy="58" rx="25" ry="26" fill="url(#tSkin)" stroke="#2c1d18" stroke-width="2.1"/>
+      <path d="M 54 55 Q 55 27 80 27 Q 105 27 106 55 Q 98 39 80 39 Q 62 39 54 55 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="80" cy="49" r="2.2" fill="#1d4ed8"/>
+      <!-- Glasses -->
+      <rect x="61" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <rect x="85" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <line x1="75" y1="58" x2="85" y2="58" stroke="#334155" stroke-width="1.6"/>
+      <path d="M 61 50 Q 68 47 75 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+<path d="M 85 48 Q 92 44 99 49" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="68" cy="59" rx="5.2" ry="5.8" fill="#ffffff" stroke="#2c1d18" stroke-width="1.5"/>
+<circle cx="69" cy="59.5" r="3.2" fill="#3b2316"/>
+<circle cx="70.2" cy="57.8" r="1.2" fill="#ffffff"/>
+<ellipse cx="92" cy="59" rx="5.2" ry="5.8" fill="#ffffff" stroke="#2c1d18" stroke-width="1.5"/>
+<circle cx="91" cy="59.5" r="3.2" fill="#3b2316"/>
+<circle cx="92.2" cy="57.8" r="1.2" fill="#ffffff"/>
+      <path d="M 78.5 65 Q 80 68 81.5 65" fill="none" stroke="#c98656" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 74 75 Q 80 73 86 75" fill="none" stroke="#2c1d18" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+</g>
+<text x="612" y="540" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">teacher_questioning</text>
+<rect x="704" y="299" width="167" height="247" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(707.5, 301)">
+  <defs>
+    <linearGradient id="tSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="sariGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="221" rx="35" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, -2)">
+    <!-- Footwear -->
+    <rect x="60" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <rect x="84" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 44 124 48 146" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="48" cy="148" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    <path d="M 106 102 Q 116 124 112 146" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="112" cy="148" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    
+    <!-- Royal-blue & gold Sari -->
+    <path d="M 54 94 Q 80 88 106 94 L 114 206 L 46 206 Z" fill="url(#sariGrad)" stroke="#1e3a8a" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M 48 198 L 112 198" stroke="#fbbf24" stroke-width="4"/>
+    <path d="M 55 94 Q 76 126 108 148 L 104 160 Q 68 136 52 102 Z" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.6"/>
+    <path d="M 55 94 Q 76 126 108 148" fill="none" stroke="#fbbf24" stroke-width="2.6"/>
+    <!-- Neck -->
+    <rect x="74" y="80" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+    <!-- Head & Hair -->
+    <g transform="rotate(0.0, 80, 58)">
+      <ellipse cx="80" cy="34" rx="16" ry="13" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="54" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <circle cx="106" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <ellipse cx="80" cy="58" rx="25" ry="26" fill="url(#tSkin)" stroke="#2c1d18" stroke-width="2.1"/>
+      <path d="M 54 55 Q 55 27 80 27 Q 105 27 106 55 Q 98 39 80 39 Q 62 39 54 55 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="80" cy="49" r="2.2" fill="#1d4ed8"/>
+      <!-- Glasses -->
+      <rect x="61" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <rect x="85" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <line x1="75" y1="58" x2="85" y2="58" stroke="#334155" stroke-width="1.6"/>
+      <path d="M 61 50 Q 68 47 75 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+<path d="M 85 50 Q 92 47 99 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 62 60 Q 68 54 74 60" fill="none" stroke="#2c1d18" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 86 60 Q 92 54 98 60" fill="none" stroke="#2c1d18" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 78.5 65 Q 80 68 81.5 65" fill="none" stroke="#c98656" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 71 72 Q 80 83 89 72 Z" fill="#9b2226" stroke="#2c1d18" stroke-width="1.6"/><path d="M 74 73 L 86 73" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+</g>
+<text x="787" y="540" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">teacher_happy</text>
+<rect x="879" y="299" width="167" height="247" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<g transform="translate(882.5, 301)">
+  <defs>
+    <linearGradient id="tSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7c59f"/>
+      <stop offset="100%" stop-color="#e7a977"/>
+    </linearGradient>
+    <linearGradient id="sariGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="221" rx="35" ry="7" fill="#000000" fill-opacity="0.16"/>
+  <g transform="translate(0, -2)">
+    <!-- Footwear -->
+    <rect x="60" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <rect x="84" y="206" width="16" height="9" rx="4.5" fill="#1e293b" stroke="#0f172a" stroke-width="1.6"/>
+    <!-- Arms -->
+    <path d="M 54 102 Q 36 112 34 96" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="34" cy="94" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    <path d="M 106 102 Q 124 112 126 96" fill="none" stroke="#f0b688" stroke-width="8.5" stroke-linecap="round"/>
+    <circle cx="126" cy="94" r="5.8" fill="#f7c59f" stroke="#2c1d18" stroke-width="1.6"/>
+    
+    <!-- Royal-blue & gold Sari -->
+    <path d="M 54 94 Q 80 88 106 94 L 114 206 L 46 206 Z" fill="url(#sariGrad)" stroke="#1e3a8a" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M 48 198 L 112 198" stroke="#fbbf24" stroke-width="4"/>
+    <path d="M 55 94 Q 76 126 108 148 L 104 160 Q 68 136 52 102 Z" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.6"/>
+    <path d="M 55 94 Q 76 126 108 148" fill="none" stroke="#fbbf24" stroke-width="2.6"/>
+    <!-- Neck -->
+    <rect x="74" y="80" width="12" height="14" rx="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+    <!-- Head & Hair -->
+    <g transform="rotate(0.0, 80, 58)">
+      <ellipse cx="80" cy="34" rx="16" ry="13" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="54" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <circle cx="106" cy="60" r="5" fill="#e7a977" stroke="#2c1d18" stroke-width="1.6"/>
+      <ellipse cx="80" cy="58" rx="25" ry="26" fill="url(#tSkin)" stroke="#2c1d18" stroke-width="2.1"/>
+      <path d="M 54 55 Q 55 27 80 27 Q 105 27 106 55 Q 98 39 80 39 Q 62 39 54 55 Z" fill="#1f1e24" stroke="#111115" stroke-width="1.8"/>
+      <circle cx="80" cy="49" r="2.2" fill="#1d4ed8"/>
+      <!-- Glasses -->
+      <rect x="61" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <rect x="85" y="53" width="14" height="11" rx="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+      <line x1="75" y1="58" x2="85" y2="58" stroke="#334155" stroke-width="1.6"/>
+      <path d="M 61 50 Q 68 47 75 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+<path d="M 85 50 Q 92 47 99 50" fill="none" stroke="#1e1b18" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 62 60 Q 68 54 74 60" fill="none" stroke="#2c1d18" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 86 60 Q 92 54 98 60" fill="none" stroke="#2c1d18" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 78.5 65 Q 80 68 81.5 65" fill="none" stroke="#c98656" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 71 72 Q 80 83 89 72 Z" fill="#9b2226" stroke="#2c1d18" stroke-width="1.6"/><path d="M 74 73 L 86 73" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+</g>
+<text x="962" y="540" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">teacher_congratulating</text>
+</svg>
