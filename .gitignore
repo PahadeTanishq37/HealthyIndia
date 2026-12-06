@@ -1,0 +1,24 @@
+# Python virtual environment
+.venv/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Temporary build files (note: dist/*.sb3 is intentionally tracked)
+build/
+tmp/
+*.tmp
+*.bak
+*.log
+
+# Editor & OS temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
