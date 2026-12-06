@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="390" viewBox="0 0 480 390">
+  <rect width="480" height="390" fill="#0f172a"/>
+  <text x="240" y="19" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#fef08a">OFFLINE PREVIEW — Healthy India Montage (BG_HealthyIndia)</text>
+  <g transform="translate(0, 26)">
+    <svg xmlns="http://www.w3.org/2000/svg" width="420" height="170" viewBox="0 0 420 170">
+  <rect x="4" y="6" width="412" height="158" rx="22" fill="#0f172a" fill-opacity="0.22"/>
+  <rect x="2" y="2" width="412" height="158" rx="22" fill="#ffffff" fill-opacity="0.95" stroke="#0f766e" stroke-width="3"/>
+  <!-- Subtle tricolour-inspired top accent bar -->
+  <rect x="22" y="12" width="124" height="6" rx="3" fill="#f97316"/>
+  <rect x="148" y="12" width="124" height="6" rx="3" fill="#e2e8f0"/>
+  <rect x="274" y="12" width="124" height="6" rx="3" fill="#16a34a"/>
+  <text x="210" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#ea580c">HEALTHY HABITS</text>
+  <text x="210" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#0f766e">HEALTHY FAMILIES</text>
+  <text x="210" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#15803d">HEALTHY INDIA</text>
+  <text x="210" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" fill="#334155">Good hygiene helps reduce the spread of harmful germs and supports community health.</text>
+</svg>
+
+    <rect x="14" y="324" width="452" height="28" rx="8" fill="#0f172a" fill-opacity="0.72"/>
+    <text x="240" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" fill="#ffffff">Progressive reveal: HEALTHY HABITS -> HEALTHY FAMILIES -> HEALTHY INDIA</text>
+  </g>
+</svg>

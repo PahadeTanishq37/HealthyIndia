@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="390" viewBox="0 0 480 390">
+  <rect width="480" height="390" fill="#0f172a"/>
+  <text x="240" y="19" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#fef08a">OFFLINE PREVIEW — Phase 10 Transition Screen</text>
+  <g transform="translate(0, 26)">
+    <svg xmlns="http://www.w3.org/2000/svg" width="400" height="195" viewBox="0 0 400 195">
+  <rect x="6" y="8" width="388" height="179" rx="24" fill="#0f172a" fill-opacity="0.22"/>
+  <rect x="2" y="2" width="388" height="179" rx="24" fill="#fffbeb" stroke="#0f766e" stroke-width="3.5"/>
+  <rect x="22" y="12" width="116" height="5" rx="2.5" fill="#f97316"/>
+  <rect x="142" y="12" width="116" height="5" rx="2.5" fill="#cbd5e1"/>
+  <rect x="262" y="12" width="116" height="5" rx="2.5" fill="#16a34a"/>
+  <text x="196" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#0f766e">YOUR HEALTH HERO JOURNEY</text>
+  <text x="196" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#1e293b">You've learned how small habits can make a big difference!</text>
+  <rect x="52" y="96" width="288" height="34" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="196" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#15803d">Next: Make Your Health Hero Promise</text>
+  <text x="196" y="152" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" fill="#475569">Your cumulative score is displayed above! Click Play Again to replay.</text>
+</svg>
+
+    <rect x="14" y="324" width="452" height="28" rx="8" fill="#0f172a" fill-opacity="0.72"/>
+    <text x="240" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" fill="#ffffff">YOUR HEALTH HERO JOURNEY + Cumulative Score + Play Again (SCENE_PLEDGE ready)</text>
+  </g>
+</svg>
