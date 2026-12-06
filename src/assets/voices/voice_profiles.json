@@ -1,0 +1,51 @@
+{
+  "Aarav": {
+    "voice": "en-US-AnaNeural",
+    "rate": "+4%",
+    "pitch": "+0Hz",
+    "subdir": "aarav",
+    "description": "Youthful, friendly, energetic boy-like child voice"
+  },
+  "Mother": {
+    "voice": "en-IN-NeerjaNeural",
+    "rate": "-4%",
+    "pitch": "+0Hz",
+    "subdir": "mother",
+    "description": "Warm, caring, gentle Indian English adult female voice"
+  },
+  "Teacher": {
+    "voice": "en-GB-SoniaNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "subdir": "teacher",
+    "description": "Clear, confident, encouraging adult female classroom voice"
+  },
+  "Germ1": {
+    "voice": "en-US-GuyNeural",
+    "rate": "+12%",
+    "pitch": "+28Hz",
+    "subdir": "germ1",
+    "description": "Playful, mischievous, higher-pitched cartoon germ voice"
+  },
+  "Germ2": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "+4%",
+    "pitch": "-16Hz",
+    "subdir": "germ2",
+    "description": "Humorous, slightly deeper mischievous cartoon germ voice"
+  },
+  "Labby": {
+    "voice": "en-IN-PrabhatNeural",
+    "rate": "+4%",
+    "pitch": "+6Hz",
+    "subdir": "labby",
+    "description": "Friendly, cheerful, clear Indian English science mascot voice"
+  },
+  "Students": {
+    "voice": "en-US-AnaNeural",
+    "rate": "-2%",
+    "pitch": "+4Hz",
+    "subdir": "classmates",
+    "description": "Youthful, energetic classroom student greeting voice"
+  }
+}
